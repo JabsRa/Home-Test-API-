@@ -1,13 +1,5 @@
 # REST Assured Automation Framework – FakerAPI
 
-> **Enterprise-grade API Automation Framework** using **REST Assured + Java 11 + JUnit 5 + Allure**
-
-Project ini dibuat dengan mindset **Senior Automation Engineer / SDET**, berfokus pada:
-- Clean architecture
-- Maintainability
-- Defensive testing
-- CI/CD readiness
-
 API under test menggunakan **fakerapi.it** sebagai public mock API.
 
 ---
@@ -64,7 +56,7 @@ src
 
 ---
 
-## 🧠 Design Principles (Senior Mindset)
+## 🧠 Design Principles
 
 ### ✅ Separation of Concern
 - **Test class** → hanya flow test
@@ -158,28 +150,3 @@ Endpoint:
 GET /addresses?_quantity={number}
 ```
 
----
-
-## 🚫 Anti-Patterns Avoided
-
-❌ Hardcoded endpoint di test
-❌ Assertion langsung di test class
-❌ JSONPath string-based assertion
-❌ Over-strict equality assertion
-❌ Logging manual di setiap test
-
----
-
-## 🚀 CI/CD Ready
-
-Framework ini siap untuk:
-- Jenkins
-- GitHub Actions
-- GitLab CI
-
-Semua artifact berada di:
-```
-target/
-```
-
----
