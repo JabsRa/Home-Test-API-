@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["status", "code", "total", "data"],
+  "properties": {
+    "status": { "type": "string" },
+    "code": { "type": "number" },
+    "total": { "type": "number" },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["street", "city", "country"],
+        "properties": {
+          "street": { "type": "string" },
+          "streetName": { "type": "string" },
+          "buildingNumber": { "type": "string" },
+          "city": { "type": "string" },
+          "zipcode": { "type": "string" },
+          "country": { "type": "string" },
+          "country_code": { "type": "string" },
+          "latitude": { "type": ["number", "null"] },
+          "longitude": { "type": ["number", "null"] }
+        }
+      }
+    }
+  }
+}
